@@ -1,0 +1,38 @@
+[
+  {
+    "id": "SOC-001",
+    "category": "phishing",
+    "affected_assets": 1,
+    "privileged_account": false,
+    "sensitive_data": false,
+    "ongoing": false,
+    "known_indicator_match": true
+  },
+  {
+    "id": "SOC-002",
+    "category": "suspicious_login",
+    "affected_assets": 2,
+    "privileged_account": true,
+    "sensitive_data": false,
+    "ongoing": true,
+    "known_indicator_match": false
+  },
+  {
+    "id": "SOC-003",
+    "category": "data_exfiltration",
+    "affected_assets": 4,
+    "privileged_account": true,
+    "sensitive_data": true,
+    "ongoing": true,
+    "known_indicator_match": true
+  },
+  {
+    "id": "SOC-004",
+    "category": "ransomware",
+    "affected_assets": 15,
+    "privileged_account": false,
+    "sensitive_data": true,
+    "ongoing": true,
+    "known_indicator_match": true
+  }
+]

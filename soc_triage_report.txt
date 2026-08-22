@@ -1,0 +1,60 @@
+PYTHON SOC ALERT TRIAGE REPORT
+========================================
+
+Alerts reviewed: 4
+
+Alert ID: SOC-001
+Category: phishing
+Severity: MEDIUM
+Score: 5
+Recommended Action: Investigate
+Reasoning:
+  - Base score for category: phishing.
+  - One asset affected.
+  - Known suspicious indicator match.
+----------------------------------------
+Alert ID: SOC-002
+Category: suspicious_login
+Severity: HIGH
+Score: 9
+Recommended Action: Escalate
+Reasoning:
+  - Base score for category: suspicious_login.
+  - Privileged account involved.
+  - Multiple assets affected.
+  - Activity is ongoing.
+----------------------------------------
+Alert ID: SOC-003
+Category: data_exfiltration
+Severity: CRITICAL
+Score: 17
+Recommended Action: Immediate coordinated response
+Reasoning:
+  - Base score for category: data_exfiltration.
+  - Privileged account involved.
+  - Sensitive data may be affected.
+  - Multiple assets affected.
+  - Activity is ongoing.
+  - Known suspicious indicator match.
+----------------------------------------
+Alert ID: SOC-004
+Category: ransomware
+Severity: CRITICAL
+Score: 15
+Recommended Action: Immediate coordinated response
+Reasoning:
+  - Base score for category: ransomware.
+  - Sensitive data may be affected.
+  - Ten or more assets affected.
+  - Activity is ongoing.
+  - Known suspicious indicator match.
+----------------------------------------
+
+Severity Summary
+----------------------------------------
+CRITICAL: 2
+HIGH:     1
+MEDIUM:   1
+LOW:      0
+
+Analyst note: This simplified triage model supports prioritization. Final severity and response decisions should consider organizational context, evidence quality, asset criticality, and established incident-response procedures.
